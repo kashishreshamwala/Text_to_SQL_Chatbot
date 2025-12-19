@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+openai
+langchain
+langchain-community
+pymysql
+sqlalchemy
+python-dotenv
